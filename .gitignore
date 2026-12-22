@@ -1,0 +1,10 @@
+.env
+.env.*
+*.skey
+*.vkey
+*.key
+*.pem
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
