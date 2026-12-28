@@ -361,3 +361,11 @@ Gatewayz Discord/support channel listed at
 [gatewayz.ai](https://gatewayz.ai). Don't paste your node token or wallet
 private key into any support channel — Gatewayz staff will never ask for
 either.
+
+## License
+
+[PolyForm Shield 1.0.0](LICENSE.md). In short: you may use, change and run
+this software, including to earn payouts as a Gatewayz GPU operator, but not
+to provide a product or service that competes with Gatewayz. The license text
+is what governs; this summary is only a guide. Anyone you share a copy with
+must also get the license and the line in [NOTICE](NOTICE).
